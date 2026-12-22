@@ -10,4 +10,4 @@ I’m a software developer in Calgary, focused on backend engineering for AI-int
 - 🔭 Building next: **Ourly**, a shift scheduling app for restaurants and salons
 - 📫 Open to software developer roles in Calgary
 
-**Portfolio:** [kevant1302.github.io](https://kevant1302.github.io) · **LinkedIn:** [linkedin.com/in/kevantpatel](https://www.linkedin.com/in/kevantpatel) · **Email:** kevant.patel13@gmail.com
+**Portfolio:** [kevlops.com](https://www.kevlops.com) · **LinkedIn:** [linkedin.com/in/kevantpatel](https://www.linkedin.com/in/kevantpatel) · **Email:** kevant.patel13@gmail.com
